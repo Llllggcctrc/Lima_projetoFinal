@@ -127,10 +127,6 @@ h1, h2, h3 {
   color: #ffffff;
 }
 
-/* ========================================
-   SEÇÃO PRINCIPAL - HERO
-======================================== */
-
 .hero {
   color: #ffffff;
   padding: 6rem 0;
@@ -162,9 +158,6 @@ h1, h2, h3 {
   font-size: 1.1rem;
 }
 
-/* ========================================
-   SELO DE DISPONIBILIDADE
-======================================== */
 
 .badge-animada {
   display: inline-block;
@@ -176,9 +169,6 @@ h1, h2, h3 {
   animation: none;
 }
 
-/* ========================================
-   BOTÕES PRINCIPAIS
-======================================== */
 
 .hero-botoes {
   display: flex;
